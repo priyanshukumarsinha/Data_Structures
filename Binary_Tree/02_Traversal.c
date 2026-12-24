@@ -1,5 +1,5 @@
 #include "01_structure.c"
-#include "./Queue/01_structure.c"
+#include "../Queue/01_structure.c"
 
 // Pre Order Traversal
     // Step 1 : Process Root R
@@ -26,13 +26,13 @@ void inOrder(struct Node *root){
 }
 
 // Post Order Traversal
-    // Step 1 : Process Left Subtree of R in inOrder
-    // Step 2 : Process Right Subtree of R in inOrder
+    // Step 1 : Process Left Subtree of R in postOrder
+    // Step 2 : Process Right Subtree of R in postOrder
     // Step 3 : Process Root R
 void postOrder(struct Node *root){
     if(root){
-        inOrder(root->left);
-        inOrder(root->right);
+        postOrder(root->left);
+        postOrder(root->right);
         printf("%d", root->info);
     }
 }
