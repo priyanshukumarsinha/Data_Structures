@@ -35,7 +35,6 @@ int main(){
                 printf("\nInvalid Entry!!\n\n");
                 break;
         }
-        g
     }
 
     return 0;
